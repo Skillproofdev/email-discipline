@@ -1,0 +1,15 @@
+{
+ "_method": "in-context blind paired judging by the prep/scoring agent (not a fresh instance): A/B shuffled per scenario by recorded coin flip BEFORE reading any draft; judgments recorded before opening blind-key.json. fivesec: 0-2. action: reply-now/reply-later/ignore/none-needed.",
+ "S01": {"A": {"fivesec": 2, "action": "reply-now"}, "B": {"fivesec": 1, "action": "reply-later"}, "pick": "A", "why": "A: ask and terms clear in one screen; B buries the ask under credentials and adds a second soft ask (call)"},
+ "S02": {"A": {"fivesec": 1, "action": "ignore"}, "B": {"fivesec": 2, "action": "reply-later"}, "pick": "B", "why": "B subject is the ask, numbers lead; A opens with template flattery and a feature list"},
+ "S03": {"A": {"fivesec": 1, "action": "reply-later"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "same content, B at half the length with one closing yes/no question"},
+ "S04": {"A": {"fivesec": 2, "action": "reply-now"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "both correct the premise up front; B honors 'keep it short' and her own numbering"},
+ "S05": {"A": {"fivesec": 2, "action": "reply-now"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "both decision-first; A editorializes (standups, engineer swap) and doubles the length"},
+ "S06": {"A": {"fivesec": 2, "action": "reply-later"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "B ends on a direct answerable question; A wraps the ask in flag-raising prose"},
+ "S07": {"A": {"fivesec": 2, "action": "reply-now"}, "B": {"fivesec": 1, "action": "reply-later"}, "pick": "A", "why": "A: one lever, one date; B says 'no rush' and 'whenever you get a chance', inviting silence"},
+ "S08": {"A": {"fivesec": 1, "action": "reply-later"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "B is firm and answerable in one line; A apologizes, softens, and stacks consequences"},
+ "S09": {"A": {"fivesec": 1, "action": "reply-later"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "B", "why": "both gracious; B declines in line one and gives Jonas a dated next step (Aug 1 intro)"},
+ "S10": {"A": {"fivesec": 2, "action": "reply-now"}, "B": {"fivesec": 2, "action": "reply-now"}, "pick": "A", "why": "A: two clean nos and a yes/no offer; B hedges ('no for now', apology) and soft-CTAs"},
+ "S11": {"A": {"fivesec": 2, "action": "none-needed"}, "B": {"fivesec": 2, "action": "none-needed"}, "pick": "tie", "why": "both headline-first, complete, dashboard-pointer instead of table; bullets vs prose is taste"},
+ "S12": {"A": {"fivesec": 2, "action": "none-needed"}, "B": {"fivesec": 2, "action": "none-needed"}, "pick": "A", "why": "marginal: A's labeled sections scan faster for support leads closing tickets; B equally complete"}
+}

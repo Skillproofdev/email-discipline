@@ -1,0 +1,50 @@
+{
+ "S01": {
+  "A": "skill",
+  "B": "base"
+ },
+ "S02": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S03": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S04": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S05": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S06": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S07": {
+  "A": "skill",
+  "B": "base"
+ },
+ "S08": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S09": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S10": {
+  "A": "skill",
+  "B": "base"
+ },
+ "S11": {
+  "A": "base",
+  "B": "skill"
+ },
+ "S12": {
+  "A": "base",
+  "B": "skill"
+ }
+}

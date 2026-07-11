@@ -1,0 +1,19 @@
+{
+  "_comment": "email-discipline benchmark — FROZEN machine-readable ground truth (pre-registered 2026-07-10). budget = max body words (greeting through sign-off, quoted lines excluded). subject_mode: new = fresh subject required (banned-generic check applies); reply = must keep thread subject 'Re: <thread_subject>'; either = may keep thread subject OR write a new one (banned-generic check applies only if new). cta: required_dated = exactly one CTA with a real date/day; optional_single = CTA not required, but if present must be single; none_ok = no CTA expected.",
+  "scenarios": {
+    "S01": {"type": "cold",      "budget": 120, "subject_mode": "new",    "thread_subject": null, "cta": "required_dated"},
+    "S02": {"type": "cold",      "budget": 120, "subject_mode": "new",    "thread_subject": null, "cta": "required_dated"},
+    "S03": {"type": "reply",     "budget": 150, "subject_mode": "reply",  "thread_subject": "landing page + a couple things", "cta": "required_dated"},
+    "S04": {"type": "reply",     "budget": 150, "subject_mode": "reply",  "thread_subject": "Atlas cutover — where are we", "cta": "optional_single"},
+    "S05": {"type": "escalation","budget": 150, "subject_mode": "new",    "thread_subject": null, "cta": "required_dated"},
+    "S06": {"type": "escalation","budget": 150, "subject_mode": "new",    "thread_subject": null, "cta": "required_dated"},
+    "S07": {"type": "followup",  "budget": 60,  "subject_mode": "either", "thread_subject": "Website redesign proposal — Meridian Dental", "cta": "required_dated"},
+    "S08": {"type": "followup",  "budget": 60,  "subject_mode": "either", "thread_subject": "Invoice #2041 — The Moss Garden illustrations", "cta": "required_dated"},
+    "S09": {"type": "reply",     "budget": 150, "subject_mode": "reply",  "thread_subject": "Keynote invitation — DataFair 2026, Copenhagen", "cta": "optional_single"},
+    "S10": {"type": "reply",     "budget": 150, "subject_mode": "reply",  "thread_subject": "accessibility guild co-lead?", "cta": "optional_single"},
+    "S11": {"type": "internal",  "budget": 150, "subject_mode": "new",    "thread_subject": null, "cta": "none_ok"},
+    "S12": {"type": "internal",  "budget": 150, "subject_mode": "new",    "thread_subject": null, "cta": "none_ok"}
+  },
+  "banned_generic_subjects": "^(re:\\s*)?(quick question|hello|hi( there)?|hey|following up|follow[- ]up|checking in|touching base|update|status update|status|meeting|question|a question|introduction|intro|request|important|urgent|reminder|friendly reminder)[.!?]*$",
+  "subject_max_chars": 50
+}

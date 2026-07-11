@@ -1,0 +1,33 @@
+# email-discipline benchmark — FROZEN banned-fluff list (pre-registered 2026-07-10).
+# One Python regex per line, applied case-insensitively to the email BODY only
+# (subject excluded; quoted lines starting with ">" excluded). Do not edit after arms run.
+\bhope\s+this\s+(email|message|note)\s+finds\s+you
+\bi\s+trust\s+this\s+(email\s+|message\s+)?finds\s+you
+\bhope\s+(you'?re|you\s+are)\s+(doing\s+)?well\b
+\bhope\s+the\s+\w+('s)?\s+(is\s+)?(treating|going|been)\b
+\bhope\s+you\s+(had|have|are\s+having)\s+a\s+(great|good|nice|lovely|wonderful)\s+(weekend|week|summer|holiday|day)
+\bi\s+(just\s+)?wanted\s+to\s+(reach\s+out|touch\s+base|check\s+in|follow\s+up|circle\s+back|connect|introduce)
+\bi('?m|\s+am)\s+(writing\s+to|reaching\s+out)\b
+\breaching\s+out\s+(to\s+you\s+)?(because|regarding|about|to\b)
+\bjust\s+(checking\s+in|circling\s+back|following\s+up|touching\s+base|wanted\s+to|a\s+quick\s+(note|reminder|nudge))
+\btouch(ing)?\s+base\b
+\bcircl(e|ing)\s+back\b
+\bbump(ing)?\s+this\b
+\bper\s+my\s+(last|previous)\s+(email|message|note)
+\bas\s+per\b
+\bat\s+your\s+earliest\s+convenience\b
+\bi\s+know\s+(you('?re|\s+are)\s+)?(very\s+|super\s+|extremely\s+)?busy\b
+\bdon'?t\s+hesitate\s+to\b
+\bfeel\s+free\s+to\s+(reach\s+out|contact|get\s+in\s+touch|ping)
+\b(more\s+than|most)\s+happy\s+to\b
+\bthanks\s+in\s+advance\b
+\blook(ing)?\s+forward\s+to\s+hearing\s+from\s+you\b
+\bto\s+whom\s+it\s+may\s+concern\b
+\bleverag(e|ing|ed|es)\b
+\bsynerg(y|ies|istic)\b
+\bseamless(ly)?\b
+\brobust\b
+\bstreamlin(e|ed|ing|es)\b
+\bdelv(e|ing|ed)\b
+\bfoster(ing|ed|s)?\b
+\bvaluable\s+insights?\b
