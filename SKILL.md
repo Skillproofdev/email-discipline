@@ -1,6 +1,6 @@
 ---
 name: email-discipline
-description: Use whenever the user asks to write, draft, or improve an email — "write an email", "reply to this", "follow up with", "draft a cold email to", declines, escalations, internal updates — or pastes an email/thread and wants a response. Enforces reply-getting discipline: one ask per email, subject = the ask, hard word budgets by type, banned-fluff scan, CTA with a date, answer-their-questions-first replies. Do not trigger for marketing email campaigns, newsletters, or lifecycle/drip sequences — dedicated marketing skills own those — nor for inbox triage or sending/API integration tasks.
+description: "Use whenever the user asks to write, draft, or improve an email — \"write an email\", \"reply to this\", \"follow up with\", \"draft a cold email to\", declines, escalations, internal updates — or pastes an email/thread and wants a response. Enforces reply-getting discipline: one ask per email, subject = the ask, hard word budgets by type, banned-fluff scan, CTA with a date, answer-their-questions-first replies. Do not trigger for marketing email campaigns, newsletters, or lifecycle/drip sequences — dedicated marketing skills own those — nor for inbox triage or sending/API integration tasks."
 ---
 
 # Email Discipline
